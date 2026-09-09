@@ -17,5 +17,3 @@ hardlink Common/.bash_functions <=> C:\Users\BK\.bash_functions
 hardlink Windows/.bash_profile  <=> C:\Users\BK\.bash_profile
 hardlink Windows/.bashrc        <=> C:\Users\BK\.bashrc
 hardlink Windows/.inputrc       <=> C:\Users\BK\.inputrc
-
-hardlink Windows/.config/git/git-prompt.sh <=> C:\Users\BK\.config\git\git-prompt.sh
