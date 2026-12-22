@@ -65,6 +65,8 @@
 		"command": "-editor.action.blockComment",
 		"when": "editorTextFocus && !editorReadonly"
 	},
+	
+	// Move current editor tab to the left
 	{
 		"key": "ctrl+alt+left",
 		"command": "workbench.action.moveEditorLeftInGroup"
@@ -73,6 +75,8 @@
 		"key": "ctrl+shift+pageup",
 		"command": "-workbench.action.moveEditorLeftInGroup"
 	},
+
+	// Move current editor tab to the right
 	{
 		"key": "ctrl+alt+right",
 		"command": "workbench.action.moveEditorRightInGroup"
@@ -81,6 +85,8 @@
 		"key": "ctrl+shift+pagedown",
 		"command": "-workbench.action.moveEditorRightInGroup"
 	},
+
+	// Move current editor tab to the next group
 	{
 		"key": "ctrl+alt+]",
 		"command": "workbench.action.moveEditorToNextGroup"
@@ -89,6 +95,8 @@
 		"key": "ctrl+alt+right",
 		"command": "-workbench.action.moveEditorToNextGroup"
 	},
+	
+	// Move current editor tab to the previous group
 	{
 		"key": "ctrl+alt+[",
 		"command": "workbench.action.moveEditorToPreviousGroup"
@@ -97,6 +105,8 @@
 		"key": "ctrl+alt+left",
 		"command": "-workbench.action.moveEditorToPreviousGroup"
 	},
+
+	// Disable chat keybinds
 	{
 		"key": "ctrl+k i",
 		"command": "-inlineChat.startWithCurrentLine",
@@ -123,23 +133,25 @@
 		"when": "inlineChatHasEditsAgent && !chatEdits.isGlobalEditingSession && chatEdits.requestCount >= 1"
 	},
 
-	// Paste and Indent extension
-	/*
+	// Switch editor group focus
 	{
-		"key": "ctrl+v",
-		"command": "pasteAndIndent.action",
-		"when": "editorTextFocus && !editorReadonly"
+		"key": "ctrl+numpad6",
+		"command": "workbench.action.focusNextGroup"
 	},
 	{
-		"key": "ctrl+v",
-		"command": "editor.action.clipboardPasteAction",
-		"when": "!editorTextFocus"
+		"key": "ctrl+numpad4",
+		"command": "workbench.action.focusPreviousGroup"
+	},
+
+	// Recursive folding
+	{
+		"key": "ctrl+shift+alt+[",
+		"command": "editor.foldRecursively",
+		"when": "editorTextFocus && foldingEnabled"
 	},
 	{
-		"key": "ctrl+shift+v",
-		"command": "editor.action.clipboardPasteAction",
-		"when": "editorTextFocus && !editorReadonly"
+		"key": "ctrl+shift+alt+]",
+		"command": "editor.unfoldRecursively",
+		"when": "editorTextFocus && foldingEnabled"
 	}
-	*/
-	// Paste and Indent extension
 ]

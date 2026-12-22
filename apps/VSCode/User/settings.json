@@ -1,29 +1,4 @@
 {
-	"[css]": {
-		"editor.defaultFormatter": "vscode.css-language-features"
-	},
-	"[html]": {
-		"editor.defaultFormatter": "vscode.html-language-features"
-	},
-	"[javascript]": {
-		/* "editor.defaultFormatter": "oxc.oxc-vscode" */
-		"editor.defaultFormatter": "vscode.typescript-language-features"
-	},
-	"[json]": {
-		"editor.defaultFormatter": "vscode.json-language-features"
-	},
-	"[jsonc]": {
-		"editor.defaultFormatter": "vscode.json-language-features"
-	},
-	"[typescript]": {
-		/* "editor.defaultFormatter": "esbenp.prettier-vscode" */
-		/* "editor.defaultFormatter": "oxc.oxc-vscode" */
-		"editor.defaultFormatter": "vscode.typescript-language-features"
-	},
-	"[xml]": {
-		"editor.defaultFormatter": "redhat.vscode-xml"
-	},
-
 	"breadcrumbs.symbolSortOrder": "name",
 
 	"chat.agent.enabled": false,
@@ -31,35 +6,7 @@
 	"chat.disableAIFeatures": true,
 	"chat.mcp.access": "none",
 	"chat.sendElementsToChat.attachCSS": false,
-	"chat.sendElementsToChat.attachImages": false,
 	"chat.sendElementsToChat.enabled": false,
-
-	"colorInfo.languages": [
-		{
-			"selector": "css",
-			"colors": "css"
-		},
-		{
-			"selector": "json",
-			"colors": "hex"
-		},
-		{
-			"selector": "less",
-			"colors": "css"
-		},
-		{
-			"selector": "sass",
-			"colors": "css"
-		},
-		{
-			"selector": "scss",
-			"colors": "css"
-		},
-		{
-			"selector": "xml",
-			"colors": "css"
-		}
-	],
 
 	"debug.breakpointsView.presentation": "tree",
 
@@ -93,24 +40,12 @@
 	},
 
 	"extensions.experimental.affinity": {
-		"asvetliakov.vscode-neovim": 1,
-		"bmewburn.vscode-intelephense-client": 1,
-		"dbaeumer.vscode-eslint": 1,
-		"DEVSENSE.composer-php-vscode": 1,
-		"DEVSENSE.intelli-php-vscode": 1,
-		"DEVSENSE.phptools-vscode": 1,
-		"DEVSENSE.profiler-php-vscode": 1,
-		"eamodio.gitlens": 1,
-		"esbenp.prettier-vscode": 1,
-		"Gruntfuggly.todo-tree": 1,
-		"kgz.mago-unofficial": 1,
-		"kokororin.vscode-phpfmt": 1,
-		"ms-vscode-remote.remote-wsl": 1,
-		"oxc.oxc-vscode": 1,
-		"prettier.prettier-vscode": 1,
-		"revilowaldow.5etools-language-server": 1,
-		"st-pham.php-refactor-tool": 1,
-		"vsls-contrib.gistfs": 1,
+		/* 5eTools Language Server */ "revilowaldow.5etools-language-server": 1,
+		/* Better Todo Tree */ "FanaticPythoner.better-todo-tree": 1,
+		/* EditorConfig */ "EditorConfig.EditorConfig": 1,
+		/* GistPad */ "vsls-contrib.gistfs": 1,
+		/* GitLens */ "eamodio.gitlens": 1,
+		/* vscode-icons */ "vscode-icons-team.vscode-icons": 1,
 	},
 	"extensions.ignoreRecommendations": true,
 	
@@ -135,13 +70,14 @@
 
 	"git.openRepositoryInParentFolders": "never",
 
-	"gitlens.hovers.currentLine.details": false,
-	"gitlens.hovers.currentLine.over": "line",
 	"gitlens.codeLens.enabled": false,
+	"gitlens.defaultDateFormat": null,
 	"gitlens.defaultDateLocale": "en-CA",
 	"gitlens.defaultDateShortFormat": null,
-	"gitlens.defaultDateFormat": null,
+	"gitlens.graph.details.location": "auto",
 	"gitlens.home.preview.enabled": false,
+	"gitlens.hovers.currentLine.details": false,
+	"gitlens.hovers.currentLine.over": "line",
 	"gitlens.plusFeatures.enabled": false,
 	"gitlens.telemetry.enabled": false,
 	"gitlens.views.commitDetails.files.layout": "tree",
@@ -152,27 +88,26 @@
 	"html.hover.references": false,
 	"html.suggest.html5": false,
 
-	"intelephense.environment.phpVersion": "8.4.15",
-	"intelephense.format.enable": false,
-
-	"mago.path": "C:\\Users\\BK\\bin\\mago\\current\\mago.exe",
+	"json.schemaDownload.trustedDomains": {
+		"https://developer.microsoft.com/json-schemas/": true,
+		"https://json-schema.org/": true,
+		"https://json.schemastore.org/": true,
+		"https://raw.githack.com": true,
+		"https://raw.githubusercontent.com": true,
+		"https://raw.githubusercontent.com/devcontainers/spec/": true,
+		"https://raw.githubusercontent.com/microsoft/vscode/": true,
+		"https://schemastore.azurewebsites.net/": true,
+		"https://spec.openapis.org/": true,
+		"https://www.schemastore.org/": true
+	},
 
 	"markdown.preview.fontFamily": "'Noto Serif', system-ui, sans-serif",
 	"markdown.preview.fontSize": 16,
 
 	"outline.collapseItems": "alwaysCollapse",
 
-	"php.executablePath": "C:\\Users\\BK\\scoop\\apps\\php\\current\\php.exe",
-	"php.format.codeStyle": "WordPress",
-	/* "php.version": "8.4", */
-
 	"powershell.integratedConsole.showOnStartup": false,
 	"powershell.promptToUpdatePowerShell": false,
-
-	"prettier.printWidth": 800,
-	"prettier.useTabs": true,
-
-	"redhat.telemetry.enabled": false,
 
 	"search.exclude": {
 		"**/node_modules": true,
@@ -201,9 +136,11 @@
 	"terminal.integrated.persistentSessionReviveProcess": "never",
 	"terminal.integrated.tabs.location": "left",
 	
+	"workbench.browser.sendElementsToChat.attachImages": false,
 	"workbench.colorTheme": "Dark+",
 	"workbench.editor.focusRecentEditorAfterClose": false,
 	"workbench.editor.highlightModifiedTabs": true,
+	"workbench.editor.useModal": "off",
 	"workbench.iconTheme": "vscode-icons",
 	"workbench.secondarySideBar.defaultVisibility": "hidden",
 	"workbench.tree.renderIndentGuides": "always",
