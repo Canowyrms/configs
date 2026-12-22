@@ -24,16 +24,19 @@
 # My Devices
 # ----------------------
 
-fdca:3be8:3d34::92        pi.hole pi-hole pihole
-10.0.0.92                 pi.hole pi-hole pihole
+2604:3d09:8676:f900::53  pi.hole pi-hole pihole # Ethernet
+10.0.0.53                pi.hole pi-hole pihole # Ethernet
+2604:3d09:8676:f900::92  pi.hole pi-hole pihole # WiFi
+10.0.0.92                pi.hole pi-hole pihole # WiFi
 
-fdca:3be8:3d34::194       desktop.local
-10.0.0.194                desktop.local
+2604:3d09:8676:f900::194 desktop.local
+10.0.0.194               desktop.local
 
-fdca:3be8:3d34::132       laptop.local # Ethernet
-fdca:3be8:3d34::196       laptop.local # WiFi
-10.0.0.132                laptop.local # Ethernet
-10.0.0.196                laptop.local # WiFi
+2604:3d09:8676:f900::132 laptop.local # Ethernet
+10.0.0.132               laptop.local # Ethernet
+2604:3d09:8676:f900::196 laptop.local # WiFi
+10.0.0.196               laptop.local # WiFi
+
 
 
 # ----------------------
@@ -55,29 +58,11 @@ fdca:3be8:3d34::196       laptop.local # WiFi
 
 
 # ----------------------
-# Adobe Bullshit
+# Yarr
 # ----------------------
 
+# Adobe
 127.0.0.1 cc-api-data.adobe.io ic.adobe.io genuine.adobe.com prod.adobegenuine.com assets.adobedtm.com
 
-
-
-# ----------------------
-# Tracker blocking easy wins
-# ----------------------
-
-0.0.0.0 mobile.events.data.microsoft.com www.mobile.events.data.microsoft.com
-0.0.0.0 mobile.events.data.trafficmanager.net www.mobile.events.data.trafficmanager.net
-
-
-
-# ----------------------
-# Docker
-# ----------------------
-
-# Added by Docker Desktop
-10.0.0.194 host.docker.internal
-10.0.0.194 gateway.docker.internal
-# To allow the same kube context to work on the host and the container:
-127.0.0.1 kubernetes.docker.internal
-# End of section
+# Aomei
+0.0.0.0 aomeitech.com www.aomeitech.com
