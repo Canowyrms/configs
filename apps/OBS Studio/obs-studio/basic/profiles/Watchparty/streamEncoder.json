@@ -1,1 +1,1 @@
-{"rate_control":"CBR","keyint_sec":1,"multipass":"fullres","preset":"p7","bitrate":15000}
+{"rate_control":"CQVBR","keyint_sec":1,"multipass":"fullres","preset":"p7","bitrate":15000,"max_bitrate":15000,"bf":2,"target_quality":20}

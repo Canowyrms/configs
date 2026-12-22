@@ -1,1 +1,1 @@
-{"rate_control":"CQVBR","max_bitrate":15000}
+{"rate_control":"CBR","max_bitrate":24000,"keyint_sec":2,"bitrate":24000,"lookahead":true}
