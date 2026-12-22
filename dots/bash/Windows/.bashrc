@@ -56,9 +56,13 @@ PROMPT_COMMAND+=("history -a")
 # Integrations
 # ----------------------
 
+# fnm
+# https://github.com/Schniz/fnm
+
+eval "$(fnm env --use-on-cd --shell bash)"
+
 # fzf
 # https://github.com/junegunn/fzf
-# ----------------------
 
 if [ -x ~/scoop/shims/fzf ] || [ -x /usr/bin/fzf ]; then
 	# Set up fzf key bindings and fuzzy completion
@@ -68,7 +72,6 @@ fi
 
 # zoxide - Smart `cd`
 # https://github.com/ajeetdsouza/zoxide
-# ----------------------
 
 if [ -x ~/scoop/shims/zoxide ] || [ -x /usr/bin/zoxide ]; then
 	eval "$(zoxide init bash)"
