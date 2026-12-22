@@ -18,3 +18,19 @@ Configs stored in this repo should use hardlinks or junctions wherever possible.
 - Changes I make here should, in most cases, be picked up by the application automatically.
 - Changes I make in applications should, in most cases, be picked up by git automatically.
 - No more manual syncing (in comparison to how I was tracking configs in the past).
+
+Tracking locations
+
+```
+junction localDir => Path\To\Target
+```
+
+Using LinkShellExt:
+- Right-click `Target`, pick link source.
+- Right-click in this repo, drop as junction.
+
+Using CMD:
+- `mklink /J "localDir" "Path\To\Target"`
+
+Using PowerShell:
+- `New-Item -ItemType Junction -Path 'localDir' -Target 'Path\To\Target'`
