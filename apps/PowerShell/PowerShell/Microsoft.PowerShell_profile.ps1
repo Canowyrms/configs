@@ -1,4 +1,15 @@
 # ----------------------
+# Aliases
+# ----------------------
+
+# PowerShell-equivalent of bash's `which`.
+function which ($Name) { (Get-Command $Name).Source }
+function which2 ($Name) {
+    (Get-Command $Name -CommandType Application, ExternalScript).Path | Select-Object -First 1
+}
+
+
+# ----------------------
 # Chocolatey
 # ----------------------
 # See https://ch0.co/tab-completion for details.
@@ -21,6 +32,14 @@ if (Test-Path($ScoopCompletion)) { Import-Module "$ScoopCompletion" }
 
 
 # ----------------------
+# FNM
+# ----------------------
+# https://github.com/Schniz/fnm
+
+fnm env --use-on-cd --shell powershell | Out-String | Invoke-Expression
+
+
+# ----------------------
 # User scripts
 # ----------------------
 
@@ -28,9 +47,6 @@ $MyScripts = "$env:UserProfile\Documents\PowerShell\Scripts"
 
 $caddy = "$MyScripts\caddy_completion.ps1"
 if (Test-Path($caddy)) { . $caddy }
-
-$ddev = "$MyScripts\ddev_completion.ps1"
-if (Test-Path($ddev)) { . $ddev }
 
 #$volta = "$MyScripts\volta_completion.ps1"
 #if (Test-Path($volta)) { . $volta }
@@ -59,10 +75,3 @@ if (Test-Path($PsFzfPath)) {
 # ----------------------
 
 Invoke-Expression (& { (zoxide init powershell | Out-String) })
-
-
-# ----------------------
-# Starship prompt
-# ----------------------
-
-#Invoke-Expression (&starship init powershell)
